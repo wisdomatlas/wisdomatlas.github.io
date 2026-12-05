@@ -1,0 +1,47 @@
+[
+  {
+    "id": "pirlantalar",
+    "title": "Pırlantalar",
+    "en": "Pırlantalar",
+    "symbol": "✦",
+    "order": 1,
+    "types": [
+      "book"
+    ]
+  },
+  {
+    "id": "sizinti",
+    "title": "Sızıntı",
+    "en": "Sızıntı",
+    "symbol": "S",
+    "order": 2,
+    "ids": [
+      "SIZINTI"
+    ],
+    "types": [
+      "magazine"
+    ]
+  },
+  {
+    "id": "dua",
+    "title": "Dua Kitapları",
+    "en": "Prayer books",
+    "symbol": "◇",
+    "order": 3,
+    "ids": [],
+    "types": [
+      "prayer"
+    ]
+  },
+  {
+    "id": "risale",
+    "title": "Risale-i Nur",
+    "en": "Risale-i Nur",
+    "symbol": "R",
+    "order": 4,
+    "ids": [],
+    "types": [
+      "risale"
+    ]
+  }
+]

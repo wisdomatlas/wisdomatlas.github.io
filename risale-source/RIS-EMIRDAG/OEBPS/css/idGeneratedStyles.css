@@ -1,0 +1,2058 @@
+body, div, dl, dt, dd, h1, h2, h3, h4, h5, h6, p, pre, code, blockquote {
+	margin:0;
+	padding:0;
+	border-width:0;
+}
+td, th {
+	border-style:solid;
+	border-width:1px;
+}
+table {
+	border-collapse:collapse;
+}
+body {
+	-epub-hyphens:auto;
+	-webkit-hyphens:auto;
+}
+@page {
+	margin : 0px 0px 0px 0px;
+}
+p._0--ARAP-A-Serlevha {
+	color:#000000;
+	direction:rtl;
+	font-family:Uhuvvet, serif;
+	font-size:0.833em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.4;
+	margin-bottom:4px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p._0--ARAP-A--paragraf {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	direction:rtl;
+	font-family:Uhuvvet, serif;
+	font-size:0.75em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.111;
+	margin-bottom:6px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:justify;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.__PERDE-E {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:1.5em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:bold;
+	line-height:1.2;
+	margin-bottom:0;
+	margin-left:0;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.Başlık-1 {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:1.667em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:bold;
+	line-height:4;
+	margin-bottom:14px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:120px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.Başlık-1_konu-girisi-aciklama {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.917em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:bold;
+	line-height:1.364;
+	margin-bottom:9px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.Başlık-2 {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:1.167em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:bold;
+	line-height:1.286;
+	margin-bottom:6px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:9px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.Başlık-3 {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:1.083em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:bold;
+	line-height:1.154;
+	margin-bottom:3px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:6px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.Dipnot-Metni {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.667em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.313;
+	margin-bottom:1px;
+	margin-left:11px;
+	margin-right:0;
+	margin-top:1px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:justify;
+	text-decoration:none;
+	text-indent:-11px;
+	widows:1;
+}
+p.Hasiye {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.75em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.222;
+	margin-bottom:1px;
+	margin-left:11px;
+	margin-right:0;
+	margin-top:1px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:justify;
+	text-decoration:none;
+	text-indent:-11px;
+	widows:1;
+}
+p.Hasiye_dipnot {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.667em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.375;
+	margin-bottom:1px;
+	margin-left:43px;
+	margin-right:0;
+	margin-top:1px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:justify;
+	text-decoration:none;
+	text-indent:-9px;
+	widows:1;
+}
+p.Lahika-Mektup-Başlığı- {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.833em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.1;
+	margin-bottom:3px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:11px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:right;
+	text-decoration:none;
+	text-indent:20px;
+	widows:1;
+}
+p.Norm {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.917em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.364;
+	margin-bottom:3px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:3px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:justify;
+	text-decoration:none;
+	text-indent:20px;
+	widows:1;
+}
+p.Basic-Paragraph {
+	color:#000000;
+	direction:rtl;
+	font-family:"Adobe Arabic", serif;
+	font-size:1em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.2;
+	margin-bottom:0;
+	margin-left:0;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:right;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.Normal_Girintisiz {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.917em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.364;
+	margin-bottom:3px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:3px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:justify;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.Normal_ortali {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.917em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.364;
+	margin-bottom:3px;
+	margin-left:43px;
+	margin-right:43px;
+	margin-top:3px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:justify;
+	text-decoration:none;
+	text-indent:20px;
+	widows:1;
+}
+p.Sor--Nuptial--14--7 {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.917em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.364;
+	margin-bottom:3px;
+	margin-left:40px;
+	margin-right:0;
+	margin-top:3px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:justify;
+	text-decoration:none;
+	text-indent:-20px;
+	widows:1;
+}
+p.Spot {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.833em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.4;
+	margin-bottom:9px;
+	margin-left:43px;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:justify;
+	text-decoration:none;
+	text-indent:20px;
+	widows:1;
+}
+p.Spot-italic {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.833em;
+	font-style:italic;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.4;
+	margin-bottom:3px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.Spot_son {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.833em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.4;
+	margin-bottom:1px;
+	margin-left:43px;
+	margin-right:0;
+	margin-top:2px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:left;
+	text-decoration:none;
+	text-indent:20px;
+	widows:1;
+}
+p.el-Baki--hüvel--l-Baki {
+	color:#000000;
+	direction:rtl;
+	font-family:Uhuvvet, serif;
+	font-size:0.75em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:2.222;
+	margin-bottom:6px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:6px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:right;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.giris_ana_baslik {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:1.833em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:bold;
+	line-height:1.2;
+	margin-bottom:0;
+	margin-left:0;
+	margin-right:0;
+	margin-top:15px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.giris_baslik-_ust {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:1em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.2;
+	margin-bottom:0;
+	margin-left:0;
+	margin-right:0;
+	margin-top:10px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.giris_baslik_1 {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:1em;
+	font-style:italic;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.2;
+	margin-bottom:0;
+	margin-left:0;
+	margin-right:0;
+	margin-top:5px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.jenerik {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.625em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.133;
+	margin-bottom:6px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:1px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.jenerik_copyright {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.625em;
+	font-style:italic;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.133;
+	margin-bottom:6px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:1px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.motiff {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:1.5em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:0.833;
+	margin-bottom:10px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:9px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+li.normal_baklavali {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.917em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.364;
+	list-style-position:inside;
+	margin-bottom:3px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:3px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:justify;
+	text-decoration:none;
+	text-indent:14px;
+	widows:1;
+}
+p.normal_center {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:1.083em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.2;
+	margin-bottom:3px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:3px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.tablo-ici {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.917em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.364;
+	margin-bottom:3px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:3px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:left;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.yazar {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:1.167em;
+	font-style:italic;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.2;
+	margin-bottom:20px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:15px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:center;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.İsim_1--satir {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.917em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.364;
+	margin-bottom:0;
+	margin-left:0;
+	margin-right:0;
+	margin-top:6px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:right;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.İsim_1--satir_sol {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.917em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.364;
+	margin-bottom:0;
+	margin-left:40px;
+	margin-right:0;
+	margin-top:6px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:left;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.İsim_2-satir {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.883em;
+	font-style:italic;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.415;
+	margin-bottom:6px;
+	margin-left:0;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:right;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.İsim_2-satir-sol {
+	-epub-hyphens:none;
+	-webkit-hyphens:none;
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.883em;
+	font-style:italic;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.415;
+	margin-bottom:6px;
+	margin-left:40px;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:left;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.Şiir-1----üst-- {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.917em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.364;
+	margin-bottom:0;
+	margin-left:40px;
+	margin-right:0;
+	margin-top:7px;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:justify;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.Şiir-2----alt-- {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.917em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.364;
+	margin-bottom:7px;
+	margin-left:40px;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:left;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+p.Şiir-3----alt--- {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.917em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:1.364;
+	margin-bottom:0;
+	margin-left:40px;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:left;
+	text-decoration:none;
+	text-indent:0;
+	widows:1;
+}
+span._0--ARAP-A--punto-14-18 {
+	color:#000000;
+	font-family:Uhuvvet, serif;
+	font-size:0.833em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	text-decoration:none;
+}
+span._1--Arap-a-Dipnotlar {
+	color:#000000;
+	font-family:Uhuvvet, serif;
+	font-size:0.667em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	text-decoration:none;
+}
+span._--İtalik {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-style:italic;
+	font-variant:normal;
+	font-weight:normal;
+	text-decoration:none;
+}
+span._--Bold--Korinna-BT--11-15- {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-style:normal;
+	font-weight:bold;
+}
+span._--Bold-İtalik--Korrina-BT--11-15- {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-style:italic;
+	font-weight:bold;
+}
+span._--Dipnot---İtalik {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-style:italic;
+	font-variant:normal;
+	font-weight:normal;
+	text-decoration:none;
+}
+span._--Dipnot---Bold---italic {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-style:italic;
+	font-variant:normal;
+	font-weight:bold;
+	text-decoration:none;
+}
+span._---celle-cel-luh----sallall-hu-aleyhi-ve-sellem- {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.75em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+}
+span.Cevap--Nuptial-BT---18- {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:1em;
+	font-style:italic;
+	font-variant:normal;
+	font-weight:normal;
+	text-decoration:none;
+}
+span.Dipnot-Başvurusu {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.667em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	text-decoration:none;
+	vertical-align:super;
+}
+span.Dipnotun-Dipnot-basvurusu {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.583em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	text-decoration:none;
+	vertical-align:super;
+}
+span.Hasiye---İtalik {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-style:italic;
+	font-variant:normal;
+	font-weight:normal;
+	text-decoration:none;
+}
+span.Soru {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:1em;
+	font-style:italic;
+	font-variant:normal;
+	font-weight:normal;
+	text-decoration:none;
+}
+span.cellecelahu-dipnottaki {
+	color:#000000;
+	font-family:"Times New Roman", serif;
+	font-size:0.583em;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+}
+table.TableOverride-1 {
+	border-color:#000000;
+	border-style:none;
+	border-width:0px;
+}
+td.CellOverride-1 {
+	padding-bottom:0px;
+	padding-left:5px;
+	padding-right:0px;
+	padding-top:0px;
+}
+p.ParaOverride-1 {
+	page-break-before:always;
+	text-align:center;
+}
+p.ParaOverride-2 {
+	text-align:center;
+}
+span.CharOverride-1 {
+	font-family:"Times New Roman", serif;
+	font-style:normal;
+	font-weight:normal;
+}
+span.CharOverride-2 {
+	font-size:0.849em;
+	font-style:italic;
+	font-weight:normal;
+}
+span.CharOverride-3 {
+	font-size:0.889em;
+}
+p._idGenParaOverride-1 {
+	font-size:1em;
+}
+p._idGenParaOverride-2 {
+	font-size:0.964em;
+}
+p._idGenParaOverride-3 {
+	font-size:0.909em;
+}
+p._idGenParaOverride-4 {
+	font-size:0.818em;
+}
+p._idGenParaOverride-5 {
+	font-size:1.636em;
+}
+p._idGenParaOverride-6 {
+	font-size:1.273em;
+}
+p._idGenParaOverride-7 {
+	font-size:1.182em;
+}
+span._idGenCharOverride-1 {
+	font-size:1.091em;
+}
+span._idGenCharOverride-2 {
+	font-size:0.424em;
+}
+span._idGenCharOverride-3 {
+	font-size:0.849em;
+}
+span._idGenCharOverride-4 {
+	font-size:0.818em;
+}
+span._idGenCharOverride-5 {
+	font-size:0.909em;
+}
+span._idGenCharOverride-6 {
+	font-size:0.466em;
+}
+span._idGenCharOverride-7 {
+	font-size:1em;
+}
+span._idGenCharOverride-8 {
+	font-size:0.583em;
+}
+span._idGenCharOverride-9 {
+	font-size:0.518em;
+}
+span._idGenCharOverride-10 {
+	font-size:0.453em;
+}
+span._idGenCharOverride-11 {
+	font-size:0.51em;
+}
+span._idGenCharOverride-12 {
+	font-size:0.875em;
+}
+span._idGenCharOverride-13 {
+	font-size:0.778em;
+}
+span._idGenCharOverride-14 {
+	font-size:0.889em;
+}
+span._idGenCharOverride-15 {
+	font-size:0.943em;
+}
+span._idGenCharOverride-16 {
+	font-size:0.9em;
+}
+img._idGenPageitem-1 {
+	height:414px;
+	width:267px;
+}
+img._idGenPageitem-2 {
+	height:26px;
+	width:20px;
+}
+img._idGenPageitem-3 {
+	height:8px;
+	width:61px;
+}
+img._idGenPageitem-4 {
+	height:12px;
+	width:42px;
+}
+img._idGenPageitem-5 {
+	height:15px;
+	width:94px;
+}
+img._idGenPageitem-6 {
+	height:14px;
+	width:127px;
+}
+img._idGenPageitem-7 {
+	height:13px;
+	width:66px;
+}
+img._idGenPageitem-8 {
+	height:16px;
+	width:179px;
+}
+img._idGenPageitem-9 {
+	height:15px;
+	width:55px;
+}
+img._idGenPageitem-10 {
+	height:14px;
+	width:97px;
+}
+img._idGenPageitem-11 {
+	height:14px;
+	width:110px;
+}
+img._idGenPageitem-12 {
+	height:13px;
+	width:42px;
+}
+img._idGenPageitem-13 {
+	height:10px;
+	width:11px;
+}
+img._idGenPageitem-14 {
+	height:14px;
+	width:6px;
+}
+img._idGenPageitem-15 {
+	height:13px;
+	width:43px;
+}
+img._idGenPageitem-16 {
+	height:13px;
+	width:33px;
+}
+img._idGenPageitem-17 {
+	height:14px;
+	width:24px;
+}
+img._idGenPageitem-18 {
+	height:15px;
+	width:110px;
+}
+img._idGenPageitem-19 {
+	height:10px;
+	width:19px;
+}
+img._idGenPageitem-20 {
+	height:16px;
+	width:63px;
+}
+img._idGenPageitem-21 {
+	height:10px;
+	width:8px;
+}
+img._idGenPageitem-22 {
+	height:15px;
+	width:118px;
+}
+img._idGenPageitem-23 {
+	height:14px;
+	width:108px;
+}
+img._idGenPageitem-24 {
+	height:15px;
+	width:117px;
+}
+img._idGenPageitem-25 {
+	height:9px;
+	width:7px;
+}
+img._idGenPageitem-26 {
+	height:7px;
+	width:5px;
+}
+img._idGenPageitem-27 {
+	height:12px;
+	width:23px;
+}
+img._idGenPageitem-28 {
+	height:13px;
+	width:25px;
+}
+img._idGenPageitem-29 {
+	height:13px;
+	width:12px;
+}
+img._idGenPageitem-30 {
+	height:4px;
+	width:3px;
+}
+img._idGenPageitem-31 {
+	height:5px;
+	width:6px;
+}
+img._idGenPageitem-32 {
+	height:7px;
+	width:4px;
+}
+img._idGenPageitem-33 {
+	height:6px;
+	width:3px;
+}
+img._idGenPageitem-34 {
+	height:7px;
+	width:2px;
+}
+img._idGenPageitem-35 {
+	height:5px;
+	width:7px;
+}
+img._idGenPageitem-36 {
+	height:6px;
+	width:4px;
+}
+img._idGenPageitem-37 {
+	height:3px;
+	width:2px;
+}
+img._idGenPageitem-38 {
+	height:14px;
+	width:80px;
+}
+img._idGenPageitem-39 {
+	height:13px;
+	width:98px;
+}
+img._idGenPageitem-40 {
+	height:13px;
+	width:55px;
+}
+img._idGenPageitem-41 {
+	height:13px;
+	width:17px;
+}
+img._idGenPageitem-42 {
+	height:14px;
+	width:52px;
+}
+img._idGenPageitem-43 {
+	height:11px;
+	width:13px;
+}
+img._idGenPageitem-44 {
+	height:14px;
+	width:91px;
+}
+img._idGenPageitem-45 {
+	height:13px;
+	width:78px;
+}
+img._idGenPageitem-46 {
+	height:15px;
+	width:93px;
+}
+img._idGenPageitem-47 {
+	height:15px;
+	width:181px;
+}
+img._idGenPageitem-48 {
+	height:15px;
+	width:103px;
+}
+img._idGenPageitem-49 {
+	height:12px;
+	width:68px;
+}
+img._idGenPageitem-50 {
+	height:14px;
+	width:121px;
+}
+img._idGenPageitem-51 {
+	height:15px;
+	width:38px;
+}
+img._idGenPageitem-52 {
+	height:13px;
+	width:45px;
+}
+img._idGenPageitem-53 {
+	height:15px;
+	width:16px;
+}
+img._idGenPageitem-54 {
+	height:15px;
+	width:19px;
+}
+img._idGenPageitem-55 {
+	height:15px;
+	width:81px;
+}
+img._idGenPageitem-56 {
+	height:15px;
+	width:36px;
+}
+img._idGenPageitem-57 {
+	height:6px;
+	width:7px;
+}
+img._idGenPageitem-58 {
+	height:15px;
+	width:60px;
+}
+img._idGenPageitem-59 {
+	height:15px;
+	width:188px;
+}
+img._idGenPageitem-60 {
+	height:12px;
+	width:90px;
+}
+img._idGenPageitem-61 {
+	height:15px;
+	width:37px;
+}
+img._idGenPageitem-62 {
+	height:12px;
+	width:86px;
+}
+img._idGenPageitem-63 {
+	height:14px;
+	width:72px;
+}
+img._idGenPageitem-64 {
+	height:15px;
+	width:108px;
+}
+img._idGenPageitem-65 {
+	height:12px;
+	width:47px;
+}
+img._idGenPageitem-66 {
+	height:11px;
+	width:47px;
+}
+img._idGenPageitem-67 {
+	height:15px;
+	width:75px;
+}
+img._idGenPageitem-68 {
+	height:10px;
+	width:42px;
+}
+img._idGenPageitem-69 {
+	height:12px;
+	width:24px;
+}
+img._idGenPageitem-70 {
+	height:13px;
+	width:51px;
+}
+img._idGenPageitem-71 {
+	height:14px;
+	width:109px;
+}
+img._idGenPageitem-72 {
+	height:12px;
+	width:40px;
+}
+img._idGenPageitem-73 {
+	height:14px;
+	width:164px;
+}
+img._idGenPageitem-74 {
+	height:7px;
+	width:23px;
+}
+img._idGenPageitem-75 {
+	height:14px;
+	width:76px;
+}
+img._idGenPageitem-76 {
+	height:15px;
+	width:116px;
+}
+img._idGenPageitem-77 {
+	height:15px;
+	width:172px;
+}
+img._idGenPageitem-78 {
+	height:14px;
+	width:169px;
+}
+img._idGenPageitem-79 {
+	height:15px;
+	width:174px;
+}
+img._idGenPageitem-80 {
+	height:15px;
+	width:142px;
+}
+img._idGenPageitem-81 {
+	height:13px;
+	width:134px;
+}
+img._idGenPageitem-82 {
+	height:13px;
+	width:161px;
+}
+img._idGenPageitem-83 {
+	height:11px;
+	width:42px;
+}
+img._idGenPageitem-84 {
+	height:10px;
+	width:15px;
+}
+img._idGenPageitem-85 {
+	height:15px;
+	width:87px;
+}
+img._idGenPageitem-86 {
+	height:13px;
+	width:38px;
+}
+img._idGenPageitem-87 {
+	height:13px;
+	width:41px;
+}
+img._idGenPageitem-88 {
+	height:14px;
+	width:64px;
+}
+img._idGenPageitem-89 {
+	height:14px;
+	width:66px;
+}
+img._idGenPageitem-90 {
+	height:12px;
+	width:94px;
+}
+img._idGenPageitem-91 {
+	height:14px;
+	width:46px;
+}
+img._idGenPageitem-92 {
+	height:15px;
+	width:113px;
+}
+img._idGenPageitem-93 {
+	height:14px;
+	width:96px;
+}
+img._idGenPageitem-94 {
+	height:15px;
+	width:153px;
+}
+img._idGenPageitem-95 {
+	height:12px;
+	width:45px;
+}
+img._idGenPageitem-96 {
+	height:15px;
+	width:115px;
+}
+img._idGenPageitem-97 {
+	height:15px;
+	width:163px;
+}
+img._idGenPageitem-98 {
+	height:16px;
+	width:161px;
+}
+img._idGenPageitem-99 {
+	height:15px;
+	width:132px;
+}
+img._idGenPageitem-100 {
+	height:15px;
+	width:80px;
+}
+img._idGenPageitem-101 {
+	height:13px;
+	width:96px;
+}
+img._idGenPageitem-102 {
+	height:14px;
+	width:120px;
+}
+img._idGenPageitem-103 {
+	height:10px;
+	width:4px;
+}
+img._idGenPageitem-104 {
+	height:15px;
+	width:33px;
+}
+img._idGenPageitem-105 {
+	height:13px;
+	width:67px;
+}
+img._idGenPageitem-106 {
+	height:13px;
+	width:57px;
+}
+img._idGenPageitem-107 {
+	height:12px;
+	width:44px;
+}
+img._idGenPageitem-108 {
+	height:13px;
+	width:29px;
+}
+img._idGenPageitem-109 {
+	height:11px;
+	width:66px;
+}
+img._idGenPageitem-110 {
+	height:14px;
+	width:15px;
+}
+img._idGenPageitem-111 {
+	height:9px;
+	width:24px;
+}
+img._idGenPageitem-112 {
+	height:15px;
+	width:105px;
+}
+img._idGenPageitem-113 {
+	height:15px;
+	width:106px;
+}
+img._idGenPageitem-114 {
+	height:15px;
+	width:82px;
+}
+img._idGenPageitem-115 {
+	height:12px;
+	width:28px;
+}
+img._idGenPageitem-116 {
+	height:15px;
+	width:39px;
+}
+img._idGenPageitem-117 {
+	height:12px;
+	width:29px;
+}
+img._idGenPageitem-118 {
+	height:13px;
+	width:48px;
+}
+img._idGenPageitem-119 {
+	height:12px;
+	width:50px;
+}
+img._idGenPageitem-120 {
+	height:14px;
+	width:79px;
+}
+img._idGenPageitem-121 {
+	height:14px;
+	width:150px;
+}
+img._idGenPageitem-122 {
+	height:15px;
+	width:191px;
+}
+img._idGenPageitem-123 {
+	height:14px;
+	width:200px;
+}
+img._idGenPageitem-124 {
+	height:15px;
+	width:89px;
+}
+img._idGenPageitem-125 {
+	height:11px;
+	width:53px;
+}
+img._idGenPageitem-126 {
+	height:12px;
+	width:75px;
+}
+img._idGenPageitem-127 {
+	height:5px;
+	width:5px;
+}
+img._idGenPageitem-128 {
+	height:10px;
+	width:32px;
+}
+img._idGenPageitem-129 {
+	height:14px;
+	width:58px;
+}
+img._idGenPageitem-130 {
+	height:14px;
+	width:26px;
+}
+img._idGenPageitem-131 {
+	height:12px;
+	width:11px;
+}
+img._idGenPageitem-132 {
+	height:13px;
+	width:74px;
+}
+img._idGenPageitem-133 {
+	height:14px;
+	width:85px;
+}
+img._idGenPageitem-134 {
+	height:12px;
+	width:16px;
+}
+img._idGenPageitem-135 {
+	height:14px;
+	width:68px;
+}
+img._idGenPageitem-136 {
+	height:11px;
+	width:27px;
+}
+img._idGenPageitem-137 {
+	height:15px;
+	width:50px;
+}
+img._idGenPageitem-138 {
+	height:15px;
+	width:49px;
+}
+img._idGenPageitem-139 {
+	height:16px;
+	width:115px;
+}
+img._idGenPageitem-140 {
+	height:14px;
+	width:103px;
+}
+img._idGenPageitem-141 {
+	height:15px;
+	width:74px;
+}
+img._idGenPageitem-142 {
+	height:12px;
+	width:52px;
+}
+img._idGenPageitem-143 {
+	height:13px;
+	width:75px;
+}
+img._idGenPageitem-144 {
+	height:14px;
+	width:67px;
+}
+img._idGenPageitem-145 {
+	height:12px;
+	width:100px;
+}
+img._idGenPageitem-146 {
+	height:15px;
+	width:266px;
+}
+img._idGenPageitem-147 {
+	height:13px;
+	width:175px;
+}
+img._idGenPageitem-148 {
+	height:14px;
+	width:177px;
+}
+img._idGenPageitem-149 {
+	height:12px;
+	width:164px;
+}
+img._idGenPageitem-150 {
+	height:13px;
+	width:144px;
+}
+img._idGenPageitem-151 {
+	height:15px;
+	width:238px;
+}
+img._idGenPageitem-152 {
+	height:14px;
+	width:136px;
+}
+img._idGenPageitem-153 {
+	height:14px;
+	width:188px;
+}
+img._idGenPageitem-154 {
+	height:13px;
+	width:188px;
+}
+img._idGenPageitem-155 {
+	height:15px;
+	width:185px;
+}
+img._idGenPageitem-156 {
+	height:13px;
+	width:177px;
+}
+img._idGenPageitem-157 {
+	height:13px;
+	width:213px;
+}
+img._idGenPageitem-158 {
+	height:12px;
+	width:174px;
+}
+img._idGenPageitem-159 {
+	height:12px;
+	width:159px;
+}
+img._idGenPageitem-160 {
+	height:13px;
+	width:153px;
+}
+img._idGenPageitem-161 {
+	height:14px;
+	width:119px;
+}
+img._idGenPageitem-162 {
+	height:15px;
+	width:180px;
+}
+img._idGenPageitem-163 {
+	height:14px;
+	width:174px;
+}
+img._idGenPageitem-164 {
+	height:13px;
+	width:180px;
+}
+img._idGenPageitem-165 {
+	height:13px;
+	width:171px;
+}
+img._idGenPageitem-166 {
+	height:12px;
+	width:184px;
+}
+img._idGenPageitem-167 {
+	height:13px;
+	width:191px;
+}
+img._idGenPageitem-168 {
+	height:13px;
+	width:193px;
+}
+img._idGenPageitem-169 {
+	height:12px;
+	width:193px;
+}
+img._idGenPageitem-170 {
+	height:12px;
+	width:182px;
+}
+img._idGenPageitem-171 {
+	height:14px;
+	width:81px;
+}
+img._idGenPageitem-172 {
+	height:13px;
+	width:182px;
+}
+img._idGenPageitem-173 {
+	height:14px;
+	width:179px;
+}
+img._idGenPageitem-174 {
+	height:12px;
+	width:171px;
+}
+img._idGenPageitem-175 {
+	height:14px;
+	width:217px;
+}
+img._idGenPageitem-176 {
+	height:13px;
+	width:167px;
+}
+img._idGenPageitem-177 {
+	height:12px;
+	width:177px;
+}
+img._idGenPageitem-178 {
+	height:14px;
+	width:149px;
+}
+img._idGenPageitem-179 {
+	height:12px;
+	width:135px;
+}
+img._idGenPageitem-180 {
+	height:13px;
+	width:141px;
+}
+img._idGenPageitem-181 {
+	height:13px;
+	width:79px;
+}
+img._idGenPageitem-182 {
+	height:13px;
+	width:39px;
+}
+img._idGenPageitem-183 {
+	height:13px;
+	width:113px;
+}
+img._idGenPageitem-184 {
+	height:13px;
+	width:127px;
+}
+img._idGenPageitem-185 {
+	height:13px;
+	width:121px;
+}
+img._idGenPageitem-186 {
+	height:12px;
+	width:131px;
+}
+img._idGenPageitem-187 {
+	height:11px;
+	width:143px;
+}
+img._idGenPageitem-188 {
+	height:12px;
+	width:132px;
+}
+img._idGenPageitem-189 {
+	height:13px;
+	width:152px;
+}
+img._idGenPageitem-190 {
+	height:12px;
+	width:144px;
+}
+img._idGenPageitem-191 {
+	height:13px;
+	width:138px;
+}
+img._idGenPageitem-192 {
+	height:12px;
+	width:146px;
+}
+img._idGenPageitem-193 {
+	height:13px;
+	width:183px;
+}
+img._idGenPageitem-194 {
+	height:15px;
+	width:150px;
+}
+img._idGenPageitem-195 {
+	height:13px;
+	width:105px;
+}
+img._idGenPageitem-196 {
+	height:13px;
+	width:145px;
+}
+img._idGenPageitem-197 {
+	height:14px;
+	width:158px;
+}
+img._idGenPageitem-198 {
+	height:14px;
+	width:160px;
+}
+img._idGenPageitem-199 {
+	height:13px;
+	width:156px;
+}
+img._idGenPageitem-200 {
+	height:13px;
+	width:157px;
+}
+img._idGenPageitem-201 {
+	height:15px;
+	width:114px;
+}
+img._idGenPageitem-202 {
+	height:13px;
+	width:101px;
+}
+img._idGenPageitem-203 {
+	height:7px;
+	width:12px;
+}
+img._idGenPageitem-204 {
+	height:11px;
+	width:81px;
+}
+img._idGenPageitem-205 {
+	height:13px;
+	width:73px;
+}
+img._idGenPageitem-206 {
+	height:14px;
+	width:21px;
+}
+img._idGenPageitem-207 {
+	height:11px;
+	width:7px;
+}
+img._idGenPageitem-208 {
+	height:11px;
+	width:23px;
+}
+img._idGenPageitem-209 {
+	height:14px;
+	width:22px;
+}
+img._idGenPageitem-210 {
+	height:9px;
+	width:11px;
+}
+img._idGenPageitem-211 {
+	height:15px;
+	width:165px;
+}
+img._idGenPageitem-212 {
+	height:11px;
+	width:5px;
+}
+img._idGenPageitem-213 {
+	height:8px;
+	width:18px;
+}
+img._idGenPageitem-214 {
+	height:13px;
+	width:37px;
+}
+img._idGenPageitem-215 {
+	height:11px;
+	width:20px;
+}
+img._idGenPageitem-216 {
+	height:12px;
+	width:27px;
+}
+img._idGenPageitem-217 {
+	height:15px;
+	width:54px;
+}
+img._idGenPageitem-218 {
+	height:13px;
+	width:21px;
+}
+img._idGenPageitem-219 {
+	height:13px;
+	width:16px;
+}
+img._idGenPageitem-220 {
+	height:13px;
+	width:11px;
+}
+img._idGenPageitem-221 {
+	height:13px;
+	width:92px;
+}
+img._idGenPageitem-222 {
+	height:12px;
+	width:69px;
+}
+img._idGenPageitem-223 {
+	height:14px;
+	width:124px;
+}
+img._idGenPageitem-224 {
+	height:13px;
+	width:107px;
+}
+img._idGenPageitem-225 {
+	height:14px;
+	width:131px;
+}
+img._idGenPageitem-226 {
+	height:11px;
+	width:60px;
+}
+img._idGenPageitem-227 {
+	height:11px;
+	width:24px;
+}
+img._idGenPageitem-228 {
+	height:12px;
+	width:32px;
+}
+img._idGenPageitem-229 {
+	height:10px;
+	width:30px;
+}
+img._idGenPageitem-230 {
+	height:11px;
+	width:38px;
+}
+img._idGenPageitem-231 {
+	height:11px;
+	width:39px;
+}
+img._idGenPageitem-232 {
+	height:12px;
+	width:35px;
+}
+img._idGenPageitem-233 {
+	height:14px;
+	width:23px;
+}
+img._idGenPageitem-234 {
+	height:14px;
+	width:31px;
+}
+img._idGenPageitem-235 {
+	height:14px;
+	width:69px;
+}
+img._idGenPageitem-236 {
+	height:14px;
+	width:32px;
+}
+img._idGenPageitem-237 {
+	height:15px;
+	width:70px;
+}
+img._idGenPageitem-238 {
+	height:13px;
+	width:112px;
+}
+img._idGenPageitem-239 {
+	height:15px;
+	width:67px;
+}
+img._idGenPageitem-240 {
+	height:14px;
+	width:51px;
+}
+img._idGenPageitem-241 {
+	height:12px;
+	width:39px;
+}
+img._idGenPageitem-242 {
+	height:14px;
+	width:112px;
+}
+img._idGenPageitem-243 {
+	height:14px;
+	width:142px;
+}
+img._idGenPageitem-244 {
+	height:14px;
+	width:167px;
+}
+img._idGenPageitem-245 {
+	height:11px;
+	width:6px;
+}
+img._idGenPageitem-246 {
+	height:13px;
+	width:59px;
+}
+img._idGenPageitem-247 {
+	height:11px;
+	width:46px;
+}
+img._idGenPageitem-248 {
+	height:13px;
+	width:56px;
+}
+img._idGenPageitem-249 {
+	height:12px;
+	width:30px;
+}
+img._idGenPageitem-250 {
+	height:13px;
+	width:54px;
+}
+img._idGenPageitem-251 {
+	height:14px;
+	width:171px;
+}
+img._idGenPageitem-252 {
+	height:11px;
+	width:37px;
+}
+img._idGenPageitem-253 {
+	height:14px;
+	width:94px;
+}
+img._idGenPageitem-254 {
+	height:12px;
+	width:141px;
+}
+img._idGenPageitem-255 {
+	height:13px;
+	width:151px;
+}
+img._idGenPageitem-256 {
+	height:11px;
+	width:41px;
+}
+img._idGenPageitem-257 {
+	height:15px;
+	width:69px;
+}
+img._idGenPageitem-258 {
+	height:14px;
+	width:59px;
+}
+img._idGenPageitem-259 {
+	height:15px;
+	width:96px;
+}
+img._idGenPageitem-260 {
+	height:15px;
+	width:76px;
+}
+img._idGenPageitem-261 {
+	height:15px;
+	width:73px;
+}
+img._idGenPageitem-262 {
+	height:9px;
+	width:30px;
+}
+img._idGenPageitem-263 {
+	height:10px;
+	width:49px;
+}
